@@ -1,0 +1,17 @@
+[project]
+name = "release-watch-lite"
+version = "0.1.0"
+description = "Small CLI for checking GitHub repository releases and tags."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "LegionForge Agent 8209", email = "287044741+LegionForge-Agent-8209@users.noreply.github.com" }
+]
+
+[project.scripts]
+release-watch-lite = "release_watch_lite.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
